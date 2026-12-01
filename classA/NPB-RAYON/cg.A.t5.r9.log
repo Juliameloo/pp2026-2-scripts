@@ -1,0 +1,61 @@
+
+
+ NAS Parallel Benchmarks 4.1 Parallel Rust version with Rayon - CG Benchmark
+
+ Size:       14000
+ Iterations:    15
+ Initialization time =           1.435 seconds
+
+   iteration             ||r||                 zeta
+       1       2.58533399966015e-13   1.9999758127704e1
+       2       2.59508354827228e-15   1.7114049574551e1
+       3       2.55095192727871e-15   1.7129666894614e1
+       4       2.55012974252024e-15   1.7130211358119e1
+       5       2.51911773448293e-15   1.7130233885635e1
+       6       2.52254297013714e-15   1.7130234987948e1
+       7       2.51792000817955e-15   1.7130235049892e1
+       8       2.49007022290864e-15   1.7130235053751e1
+       9       2.47126913149494e-15   1.7130235054010e1
+      10       2.46967564318573e-15   1.7130235054028e1
+      11       2.44577970709470e-15   1.7130235054030e1
+      12       2.45741393011754e-15   1.7130235054030e1
+      13       2.42982570589184e-15   1.7130235054030e1
+      14       2.42153919703403e-15   1.7130235054030e1
+      15       2.36318235958245e-15   1.7130235054030e1
+ Benchmark completed
+ VERIFICATION SUCCESSFUL
+ Zeta is      +1.7130235054030e1
+ Error is   +5.2055977665595e-14
+
+
+ CG Benchmark Completed
+
+ Class           =    A
+ Size            =    14000
+ Total threads   =    5
+ Iterations      =    15
+ Time in seconds =    1.5738
+ Mop/s total     =    950.8777395936132
+ Operation type  =    Floating Point
+ Verification    =    SUCCESSFUL
+ Version         =    0.0.1
+ RAND            =    randdp
+
+
+
+----------------------------------------------------------------------
+    NPB-Rust is developed by: 
+        Eduardo Machado Martins
+        Leonardo Gibrowski Fae
+        Renato Barreto Hoffmann Filho
+        Lucas Sperhacke Bianchessi
+        Dalvan Griebler
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+real	0m3.016s
+user	0m9.128s
+sys	0m0.191s

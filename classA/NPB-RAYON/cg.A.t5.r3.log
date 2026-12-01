@@ -1,0 +1,61 @@
+
+
+ NAS Parallel Benchmarks 4.1 Parallel Rust version with Rayon - CG Benchmark
+
+ Size:       14000
+ Iterations:    15
+ Initialization time =           1.431 seconds
+
+   iteration             ||r||                 zeta
+       1       2.58147337818021e-13   1.9999758127704e1
+       2       2.58496513322782e-15   1.7114049574551e1
+       3       2.54616343329122e-15   1.7129666894614e1
+       4       2.52023064820292e-15   1.7130211358119e1
+       5       2.49885830593003e-15   1.7130233885635e1
+       6       2.52702300644342e-15   1.7130234987948e1
+       7       2.48950542291886e-15   1.7130235049892e1
+       8       2.49373426802398e-15   1.7130235053751e1
+       9       2.47851784616911e-15   1.7130235054010e1
+      10       2.45238924747669e-15   1.7130235054028e1
+      11       2.45249341901870e-15   1.7130235054030e1
+      12       2.44608289859873e-15   1.7130235054030e1
+      13       2.42316500558678e-15   1.7130235054030e1
+      14       2.42914440668225e-15   1.7130235054030e1
+      15       2.35916613530652e-15   1.7130235054030e1
+ Benchmark completed
+ VERIFICATION SUCCESSFUL
+ Zeta is      +1.7130235054030e1
+ Error is   +5.2055977665595e-14
+
+
+ CG Benchmark Completed
+
+ Class           =    A
+ Size            =    14000
+ Total threads   =    5
+ Iterations      =    15
+ Time in seconds =    1.5746
+ Mop/s total     =    950.345412415568
+ Operation type  =    Floating Point
+ Verification    =    SUCCESSFUL
+ Version         =    0.0.1
+ RAND            =    randdp
+
+
+
+----------------------------------------------------------------------
+    NPB-Rust is developed by: 
+        Eduardo Machado Martins
+        Leonardo Gibrowski Fae
+        Renato Barreto Hoffmann Filho
+        Lucas Sperhacke Bianchessi
+        Dalvan Griebler
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+real	0m3.011s
+user	0m8.980s
+sys	0m0.300s

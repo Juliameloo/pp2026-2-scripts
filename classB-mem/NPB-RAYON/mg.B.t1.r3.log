@@ -1,0 +1,48 @@
+ Using compiled defaults
+
+
+ NAS Parallel Benchmarks 4.1 Parallel Rust version with Rayon - MG Benchmark
+
+ Size: 256  x  256  x  256 (class_npb B)
+ Iterations:     20
+
+ Initialization time:           5.455 seconds
+  iter   1
+  iter   5
+  iter  10
+  iter  15
+  iter  20
+ Benchmark completed
+ VERIFICATION SUCCESSFUL
+ L2 Norm is   1.8005644013552e-6
+ Error is    9.3379631355285e-14
+
+
+ MG Benchmark Completed
+
+ Class           =    B
+ Size            =    256 x 256 x 256
+ Total threads   =    1
+ Iterations      =    20
+ Time in seconds =    22.9613
+ Mop/s total     =    847.5804737700403
+ Operation type  =    Floating point
+ Verification    =    SUCCESSFUL
+ Version         =    0.0.1
+ RAND            =    randdp
+
+
+
+----------------------------------------------------------------------
+    NPB-Rust is developed by: 
+        Eduardo Machado Martins
+        Leonardo Gibrowski Fae
+        Renato Barreto Hoffmann Filho
+        Lucas Sperhacke Bianchessi
+        Dalvan Griebler
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler@edu.pucrs.br
+----------------------------------------------------------------------
+
+mem= 443992

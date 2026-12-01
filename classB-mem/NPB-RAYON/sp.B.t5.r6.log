@@ -1,0 +1,74 @@
+ Using compiled defaults
+
+
+ NAS Parallel Benchmarks 4.1 Parallel Rust version with Rayon - SP Benchmark
+
+ Size: 102 102 102
+ Iterations: 400    dt: 0.001
+
+ Time step 1
+ Time step 20
+ Time step 40
+ Time step 60
+ Time step 80
+ Time step 100
+ Time step 120
+ Time step 140
+ Time step 160
+ Time step 180
+ Time step 200
+ Time step 220
+ Time step 240
+ Time step 260
+ Time step 280
+ Time step 300
+ Time step 320
+ Time step 340
+ Time step 360
+ Time step 380
+ Time step 400
+ Verification being performed for class_npb B
+ accuracy setting for epsilon = 1.0e-8
+ Comparison of RMS-norms of residual
+           1    6.9032935799983e1   6.9032935799980e1 4.7758627903057e-14
+           2    3.0951344880842e1   3.0951344880840e1 7.8971269921387e-14
+           3    4.1033366470174e1   4.1033366470170e1 1.0597525664907e-13
+           4    3.8647690096039e1   3.8647690096040e1 3.8792620431601e-14
+           5    5.6434822725957e1   5.6434822725960e1 5.9301263365015e-14
+ Comparison of RMS-norms of solution error
+           1   9.8100061901884e-3  9.8100061901880e-3 4.1555531051784e-14
+           2   1.0228279056704e-3  1.0228279056700e-3 4.0089369810987e-13
+           3   1.7205979116917e-3  1.7205979116920e-3 1.5261774083973e-13
+           4   1.6944794282311e-3  1.6944794282310e-3 8.7530633140149e-14
+           5   1.8474562639811e-2  1.8474562639810e-2 7.5306152294802e-14
+ Verification Successful
+
+
+ SP Benchmark Completed
+
+ Class           =    B
+ Size            =    102 x 102 x 102
+ Total threads   =    5
+ Iterations      =    400
+ Time in seconds =    379.5413
+ Mop/s total     =    935.3707814701052
+ Operation type  =    Floating point
+ Verification    =    SUCCESSFUL
+ Version         =    0.0.1
+ RAND            =    randdp
+
+
+
+----------------------------------------------------------------------
+    NPB-Rust is developed by: 
+        Eduardo Machado Martins
+        Leonardo Gibrowski Fae
+        Renato Barreto Hoffmann Filho
+        Lucas Sperhacke Bianchessi
+        Dalvan Griebler
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler@edu.pucrs.br
+----------------------------------------------------------------------
+
+mem= 199056

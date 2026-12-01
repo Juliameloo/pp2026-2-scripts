@@ -1,0 +1,16 @@
+make: Entering directory '/home/guest/pp2026-2/src/NPB-CPP/NPB-OMP'
+   ===========================================
+   =      NAS PARALLEL BENCHMARKS 4.1        =
+   =      OpenMP Versions                    =
+   =      C++                                =
+   ===========================================
+
+cd IS; make CLASS=A
+make[1]: Entering directory '/home/guest/pp2026-2/src/NPB-CPP/NPB-OMP/IS'
+make[2]: Entering directory '/home/guest/pp2026-2/src/NPB-CPP/NPB-OMP/sys'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/home/guest/pp2026-2/src/NPB-CPP/NPB-OMP/sys'
+../sys/setparams is A
+g++ -std=c++14 -O3 -fopenmp -o ../bin/is.A is.o ../common/c_print_results.o ../common/c_randdp.o ../common/c_timers.o ../common/c_wtime.o -lm
+make[1]: Leaving directory '/home/guest/pp2026-2/src/NPB-CPP/NPB-OMP/IS'
+make: Leaving directory '/home/guest/pp2026-2/src/NPB-CPP/NPB-OMP'

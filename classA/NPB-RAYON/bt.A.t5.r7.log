@@ -1,0 +1,67 @@
+ Using compiled defaults
+
+
+ NAS Parallel Benchmarks 4.1 Parallel Rust version with Rayon - BT Benchmark
+
+ Size: 64 64 64
+ Iterations: 200    dt: 0.0008
+
+ Time step 1
+ Time step 20
+ Time step 40
+ Time step 60
+ Time step 80
+ Time step 100
+ Time step 120
+ Time step 140
+ Time step 160
+ Time step 180
+ Time step 200
+ Verification being performed for class_npb A
+ accuracy setting for epsilon =   1.0000000000000e-8
+ Comparison of RMS-norms of residual
+           1    1.0806346714637e2    1.0806346714637e2  7.4957683679475e-15
+           2    1.1319730901221e1    1.1319730901221e1  4.7077713814080e-15
+           3    2.5974354511582e1    2.5974354511582e1  5.7446653560951e-15
+           4    2.3665622544679e1    2.3665622544679e1  1.1409217698756e-14
+           5    2.5278963211749e2    2.5278963211748e2  1.1917819470629e-14
+ Comparison of RMS-norms of solution error
+           1    4.2348416040525e0    4.2348416040525e0  2.0973120195338e-16
+           2   4.4390282496996e-1   4.4390282496996e-1    0.0000000000000e0
+           3   9.6692480136346e-1   9.6692480136346e-1  2.2963999331895e-16
+           4   8.8302063039765e-1   8.8302063039765e-1    0.0000000000000e0
+           5    9.7379901770829e0    9.7379901770829e0  1.8241513978733e-16
+ Verification Successful
+
+
+ BT Benchmark Completed
+
+ Class           =    A
+ Size            =    64 x 64 x 64
+ Total threads   =    5
+ Iterations      =    200
+ Time in seconds =    34.4634
+ Mop/s total     =    4882.984499664414
+ Operation type  =    Floating point
+ Verification    =    SUCCESSFUL
+ Version         =    0.0.1
+ RAND            =    randdp
+
+
+
+----------------------------------------------------------------------
+    NPB-Rust is developed by: 
+        Eduardo Machado Martins
+        Leonardo Gibrowski Fae
+        Renato Barreto Hoffmann Filho
+        Lucas Sperhacke Bianchessi
+        Dalvan Griebler
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+real	0m34.943s
+user	2m46.669s
+sys	0m0.683s

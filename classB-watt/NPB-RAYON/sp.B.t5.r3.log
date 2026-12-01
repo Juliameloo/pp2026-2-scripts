@@ -1,0 +1,21 @@
+ Using compiled defaults
+
+
+ NAS Parallel Benchmarks 4.1 Parallel Rust version with Rayon - SP Benchmark
+
+ Size: 102 102 102
+ Iterations: 400    dt: 0.001
+
+ Time step 1
+ Time step 20
+ Time step 40
+ Time step 60
+ Time step 80
+ Time step 100
+ Time step 120
+ Time step 140
+ Time step 160
+ Time step 180
+ Time step 200
+client_loop: send disconnect: Connection reset
+client_loop: send disconnect: Unknown error

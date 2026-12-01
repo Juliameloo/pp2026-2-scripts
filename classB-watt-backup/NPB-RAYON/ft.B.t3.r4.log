@@ -1,0 +1,59 @@
+
+
+ NAS Parallel Benchmarks 4.1 Parallel Rust version with Rayon - FT Benchmark
+
+ Size                :  512  x 256  x 256
+ Iterations          :     20
+
+ T =    1     Checksum =       5.177643571579e2       5.077803458597e2
+ T =    2     Checksum =       5.154521291263e2       5.088249431599e2
+ T =    3     Checksum =       5.146409228650e2       5.096208912659e2
+ T =    4     Checksum =       5.142378756213e2       5.101023387619e2
+ T =    5     Checksum =       5.139626667737e2       5.103976610618e2
+ T =    6     Checksum =       5.137423460082e2       5.105948019802e2
+ T =    7     Checksum =       5.135547056878e2       5.107404165783e2
+ T =    8     Checksum =       5.133910925467e2       5.108576573661e2
+ T =    9     Checksum =       5.132470705390e2       5.109577278523e2
+ T =   10     Checksum =       5.131197729984e2       5.110460304483e2
+ T =   11     Checksum =       5.130070319283e2       5.111252433800e2
+ T =   12     Checksum =       5.129070537032e2       5.111968077719e2
+ T =   13     Checksum =       5.128182883503e2       5.112616233064e2
+ T =   14     Checksum =       5.127393733383e2       5.113203605551e2
+ T =   15     Checksum =       5.126691062021e2       5.113735928093e2
+ T =   16     Checksum =       5.126064276005e2       5.114218460548e2
+ T =   17     Checksum =       5.125504076570e2       5.114656139760e2
+ T =   18     Checksum =       5.125002331721e2       5.115053595966e2
+ T =   19     Checksum =       5.124551951846e2       5.115415130407e2
+ T =   20     Checksum =       5.124146770029e2       5.115744692211e2
+ Result verification successful
+ class_npb = B
+
+
+ FT Benchmark Completed
+
+ Class           =    B
+ Size            =    512 x 256 x 256
+ Total threads   =    3
+ Iterations      =    20
+ Time in seconds =    106.1865
+ Mop/s total     =    866.9049052128951
+ Operation type  =    Floating point
+ Verification    =    SUCCESSFUL
+ Version         =    0.0.1
+ RAND            =    randdp
+
+
+
+----------------------------------------------------------------------
+    NPB-Rust is developed by: 
+        Eduardo Machado Martins
+        Leonardo Gibrowski Fae
+        Renato Barreto Hoffmann Filho
+        Lucas Sperhacke Bianchessi
+        Dalvan Griebler
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler@edu.pucrs.br
+----------------------------------------------------------------------
+
+elapsed_s=112.85

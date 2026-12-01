@@ -1,0 +1,61 @@
+
+
+ NAS Parallel Benchmarks 4.1 Serial Rust version - CG Benchmark
+
+ Size:       14000
+ Iterations:    15
+ Initialization time =           1.512 seconds
+
+   iteration             ||r||                 zeta
+       1       2.60650812147631e-13   1.9999758127704e1
+       2       2.57531877367169e-15   1.7114049574551e1
+       3       2.59348789075185e-15   1.7129666894614e1
+       4       2.56262926848262e-15   1.7130211358119e1
+       5       2.51106135247005e-15   1.7130233885635e1
+       6       2.55819375820883e-15   1.7130234987948e1
+       7       2.54564770410681e-15   1.7130235049892e1
+       8       2.44940683285382e-15   1.7130235053751e1
+       9       2.48852359037289e-15   1.7130235054010e1
+      10       2.47715076108563e-15   1.7130235054028e1
+      11       2.49284410170029e-15   1.7130235054030e1
+      12       2.44437060612294e-15   1.7130235054030e1
+      13       2.47093619226119e-15   1.7130235054030e1
+      14       2.43816304501123e-15   1.7130235054030e1
+      15       2.42966732234484e-15   1.7130235054030e1
+ Benchmark completed
+ VERIFICATION SUCCESSFUL
+ Zeta is      +1.7130235054030e1
+ Error is   +5.1226400332279e-14
+
+
+ CG Benchmark Completed
+
+ Class           =    A
+ Size            =    14000
+ Total threads   =    1
+ Iterations      =    15
+ Time in seconds =    2.9958
+ Mop/s total     =    499.5136044440823
+ Operation type  =    Floating Point
+ Verification    =    SUCCESSFUL
+ Version         =    0.0.1
+ RAND            =    randdp
+
+
+
+----------------------------------------------------------------------
+    NPB-Rust is developed by: 
+        Eduardo Machado Martins
+        Leonardo Gibrowski Fae
+        Renato Barreto Hoffmann Filho
+        Lucas Sperhacke Bianchessi
+        Dalvan Griebler
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+real	0m4.511s
+user	0m4.497s
+sys	0m0.004s

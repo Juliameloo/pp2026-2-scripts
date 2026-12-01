@@ -1,0 +1,82 @@
+ No input file inputsp.data. Using compiled defaults
+
+
+ NAS Parallel Benchmarks 4.1 Serial C++ version - SP Benchmark
+
+ Size:   64x  64x  64
+ Iterations:  400    dt:   0.001500
+
+ Time step    1
+ Time step   20
+ Time step   40
+ Time step   60
+ Time step   80
+ Time step  100
+ Time step  120
+ Time step  140
+ Time step  160
+ Time step  180
+ Time step  200
+ Time step  220
+ Time step  240
+ Time step  260
+ Time step  280
+ Time step  300
+ Time step  320
+ Time step  340
+ Time step  360
+ Time step  380
+ Time step  400
+ Verification being performed for class A
+ accuracy setting for epsilon =  1.0000000000000E-08
+ Comparison of RMS-norms of residual
+           1 2.4799822399300E+00 2.4799822399300E+00 1.1102309753428E-14
+           2 1.1276337964369E+00 1.1276337964369E+00 3.9382396240101E-16
+           3 1.5028977888770E+00 1.5028977888770E+00 4.4323294618247E-16
+           4 1.4217816211695E+00 1.4217816211695E+00 7.1839807706542E-15
+           5 2.1292113035138E+00 2.1292113035138E+00 2.7114076083118E-15
+ Comparison of RMS-norms of solution error
+           1 1.0900140297816E-04 1.0900140297821E-04 4.5244964719211E-13
+           2 3.7343951769284E-05 3.7343951769282E-05 4.5908228883610E-14
+           3 5.0092785406540E-05 5.0092785406542E-05 3.5982948385253E-14
+           4 4.7671093939537E-05 4.7671093939528E-05 1.7327618518892E-13
+           5 1.3621613399213E-04 1.3621613399213E-04 2.1689434529053E-14
+ Verification Successful
+
+
+ SP Benchmark Completed
+ class_npb       =                        A
+ Size            =             64x  64x  64
+ Iterations      =                      400
+ Time in seconds =                    76.39
+ Mop/s total     =                  1112.89
+ Operation type  =           floating point
+ Verification    =               SUCCESSFUL
+ Version         =                      4.1
+ Compiler ver    =                   13.3.0
+ Compile date    =              16 Oct 2026
+
+ Compile options:
+    CC           = g++ -std=c++14
+    CLINK        = $(CC)
+    C_LIB        = -lm 
+    C_INC        = -I../common 
+    CFLAGS       = -O3
+    CLINKFLAGS   = -O3 
+    RAND         = (none)
+
+
+----------------------------------------------------------------------
+    NPB-CPP is developed by: 
+        Dalvan Griebler
+        Gabriell Araujo (Sequential Porting)
+        Júnior Löff (Parallel Implementation)
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler; gabriell.araujo; junior.loff@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+real	1m16.930s
+user	1m16.720s
+sys	0m0.013s

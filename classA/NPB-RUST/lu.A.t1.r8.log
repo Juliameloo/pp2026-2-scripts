@@ -1,0 +1,77 @@
+ Using compiled defaults
+
+
+ NAS Parallel Benchmarks 4.1 Serial Rust version - LU Benchmark
+
+ Size: 64 64 64
+ Iterations: 250
+
+ Time step 1
+ Time step 20
+ Time step 40
+ Time step 60
+ Time step 80
+ Time step 100
+ Time step 120
+ Time step 140
+ Time step 160
+ Time step 180
+ Time step 200
+ Time step 220
+ Time step 240
+ Time step 250
+
+ Verification being performed for class_npb A
+ accuracy setting for epsilon =   1.0000000000000e-8
+ Comparison of RMS-norms of residual
+           1    7.7902107606689e2   7.7902107606689e2 1.0215485671699e-15
+           2    6.3402765259693e1   6.3402765259693e1 6.7240859244839e-16
+           3    1.9499249727292e2   1.9499249727292e2 1.0203057491713e-15
+           4    1.7845301160419e2   1.7845301160419e2 1.4334046961393e-15
+           5    1.8384760349464e3   1.8384760349464e3 1.2367508257994e-16
+ Comparison of RMS-norms of solution error
+           1    2.9964085685472e1   2.9964085685472e1   0.0000000000000e0
+           2    2.8194576365003e0   2.8194576365003e0   0.0000000000000e0
+           3    7.3473412698775e0   7.3473412698775e0   0.0000000000000e0
+           4    6.7139225687777e0   6.7139225687777e0   0.0000000000000e0
+           5    7.0715315688393e1   7.0715315688393e1 2.0095865480997e-16
+ Comparison of surface integral
+           1    2.6030925604886e1   2.6030925604886e1 4.0944149271438e-16
+           2    2.6030925604886e1   2.6030925604886e1 4.0944149271438e-16
+           3    2.6030925604886e1   2.6030925604886e1 4.0944149271438e-16
+           4    2.6030925604886e1   2.6030925604886e1 4.0944149271438e-16
+           5    2.6030925604886e1   2.6030925604886e1 4.0944149271438e-16
+ Verification Successful
+
+
+ LU Benchmark Completed
+
+ Class           =    A
+ Size            =    64 x 64 x 64
+ Total threads   =    1
+ Iterations      =    250
+ Time in seconds =    95.6257
+ Mop/s total     =    1247.5382795399566
+ Operation type  =    Floating point
+ Verification    =    SUCCESSFUL
+ Version         =    0.0.1
+ RAND            =    randdp
+
+
+
+----------------------------------------------------------------------
+    NPB-Rust is developed by: 
+        Eduardo Machado Martins
+        Leonardo Gibrowski Fae
+        Renato Barreto Hoffmann Filho
+        Lucas Sperhacke Bianchessi
+        Dalvan Griebler
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+real	1m36.494s
+user	1m36.250s
+sys	0m0.008s

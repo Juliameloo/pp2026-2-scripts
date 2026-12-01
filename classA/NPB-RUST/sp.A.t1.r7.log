@@ -1,0 +1,77 @@
+ Using compiled defaults
+
+
+ NAS Parallel Benchmarks 4.1 Serial Rust version - SP Benchmark
+
+ Size: 64 64 64
+ Iterations: 400    dt: 0.0015
+
+ Time step 1
+ Time step 20
+ Time step 40
+ Time step 60
+ Time step 80
+ Time step 100
+ Time step 120
+ Time step 140
+ Time step 160
+ Time step 180
+ Time step 200
+ Time step 220
+ Time step 240
+ Time step 260
+ Time step 280
+ Time step 300
+ Time step 320
+ Time step 340
+ Time step 360
+ Time step 380
+ Time step 400
+ Verification being performed for class_npb A
+ accuracy setting for epsilon = 1.0e-8
+ Comparison of RMS-norms of residual
+           1    2.4799822399301e0   2.4799822399300e0 3.7783667064086e-14
+           2    1.1276337964370e0   1.1276337964369e0 9.3730103051439e-14
+           3    1.5028977888771e0   1.5028977888770e0 3.7822544740904e-14
+           4    1.4217816211696e0   1.4217816211695e0 7.7305880032040e-14
+           5    2.1292113035139e0   2.1292113035138e0 4.0045404676605e-14
+ Comparison of RMS-norms of solution error
+           1   1.0900140297816e-4  1.0900140297821e-4 4.2484760770966e-13
+           2   3.7343951769287e-5  3.7343951769282e-5 1.2320825064020e-13
+           3   5.0092785406541e-5  5.0092785406542e-5 1.6097634803929e-14
+           4   4.7671093939539e-5  4.7671093939528e-5 2.3212470091345e-13
+           5   1.3621613399212e-4  1.3621613399213e-4 5.1338294573355e-14
+ Verification Successful
+
+
+ SP Benchmark Completed
+
+ Class           =    A
+ Size            =    64 x 64 x 64
+ Total threads   =    1
+ Iterations      =    400
+ Time in seconds =    76.2434
+ Mop/s total     =    1114.9819654315177
+ Operation type  =    Floating point
+ Verification    =    SUCCESSFUL
+ Version         =    0.0.1
+ RAND            =    randdp
+
+
+
+----------------------------------------------------------------------
+    NPB-Rust is developed by: 
+        Eduardo Machado Martins
+        Leonardo Gibrowski Fae
+        Renato Barreto Hoffmann Filho
+        Lucas Sperhacke Bianchessi
+        Dalvan Griebler
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+real	1m16.847s
+user	1m16.621s
+sys	0m0.028s

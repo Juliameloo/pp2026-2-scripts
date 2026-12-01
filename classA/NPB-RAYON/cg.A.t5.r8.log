@@ -1,0 +1,61 @@
+
+
+ NAS Parallel Benchmarks 4.1 Parallel Rust version with Rayon - CG Benchmark
+
+ Size:       14000
+ Iterations:    15
+ Initialization time =           1.430 seconds
+
+   iteration             ||r||                 zeta
+       1       2.57453753492704e-13   1.9999758127704e1
+       2       2.57073945950504e-15   1.7114049574551e1
+       3       2.52306808106328e-15   1.7129666894614e1
+       4       2.55336450346883e-15   1.7130211358119e1
+       5       2.50018606604052e-15   1.7130233885635e1
+       6       2.55423452043056e-15   1.7130234987948e1
+       7       2.49653580176641e-15   1.7130235049892e1
+       8       2.47791177731751e-15   1.7130235053751e1
+       9       2.46485641386590e-15   1.7130235054010e1
+      10       2.47121547182415e-15   1.7130235054028e1
+      11       2.46442601776084e-15   1.7130235054030e1
+      12       2.44447823486661e-15   1.7130235054030e1
+      13       2.42576869693128e-15   1.7130235054030e1
+      14       2.43583324913060e-15   1.7130235054030e1
+      15       2.38674505167003e-15   1.7130235054030e1
+ Benchmark completed
+ VERIFICATION SUCCESSFUL
+ Zeta is      +1.7130235054030e1
+ Error is   +5.2055977665595e-14
+
+
+ CG Benchmark Completed
+
+ Class           =    A
+ Size            =    14000
+ Total threads   =    5
+ Iterations      =    15
+ Time in seconds =    1.5672
+ Mop/s total     =    954.8864403441636
+ Operation type  =    Floating Point
+ Verification    =    SUCCESSFUL
+ Version         =    0.0.1
+ RAND            =    randdp
+
+
+
+----------------------------------------------------------------------
+    NPB-Rust is developed by: 
+        Eduardo Machado Martins
+        Leonardo Gibrowski Fae
+        Renato Barreto Hoffmann Filho
+        Lucas Sperhacke Bianchessi
+        Dalvan Griebler
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+real	0m3.005s
+user	0m9.121s
+sys	0m0.156s

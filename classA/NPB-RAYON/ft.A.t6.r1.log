@@ -1,0 +1,48 @@
+
+
+ NAS Parallel Benchmarks 4.1 Parallel Rust version with Rayon - FT Benchmark
+
+ Size                :  256  x 256  x 128
+ Iterations          :      6
+
+ T =    1     Checksum =       5.046735008193e2       5.114047905510e2
+ T =    2     Checksum =       5.059412319734e2       5.098809666433e2
+ T =    3     Checksum =       5.069376896287e2       5.098144042213e2
+ T =    4     Checksum =       5.077892868474e2       5.101336130759e2
+ T =    5     Checksum =       5.085233095391e2       5.104914655194e2
+ T =    6     Checksum =       5.091487099959e2       5.107917842803e2
+ Result verification successful
+ class_npb = A
+
+
+ FT Benchmark Completed
+
+ Class           =    A
+ Size            =    256 x 256 x 128
+ Total threads   =    6
+ Iterations      =    6
+ Time in seconds =    5.4515
+ Mop/s total     =    1309.0861040977213
+ Operation type  =    Floating point
+ Verification    =    SUCCESSFUL
+ Version         =    0.0.1
+ RAND            =    randdp
+
+
+
+----------------------------------------------------------------------
+    NPB-Rust is developed by: 
+        Eduardo Machado Martins
+        Leonardo Gibrowski Fae
+        Renato Barreto Hoffmann Filho
+        Lucas Sperhacke Bianchessi
+        Dalvan Griebler
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+real	0m6.498s
+user	0m37.892s
+sys	0m0.068s

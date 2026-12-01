@@ -1,0 +1,68 @@
+
+
+ NAS Parallel Benchmarks 4.1 Parallel C++ version with OpenMP - CG Benchmark
+
+ Size:       14000
+ Iterations:    15
+ Initialization time =           1.011 seconds
+
+   iteration           ||r||                 zeta
+        1       2.56485380164151e-13 1.9999758127704e+01
+        2       2.54514698242942e-15 1.7114049574551e+01
+        3       2.53399760282505e-15 1.7129666894614e+01
+        4       2.53449165938139e-15 1.7130211358119e+01
+        5       2.49321435273599e-15 1.7130233885635e+01
+        6       2.50821696727821e-15 1.7130234987948e+01
+        7       2.48109254634374e-15 1.7130235049892e+01
+        8       2.44045479281260e-15 1.7130235053751e+01
+        9       2.44023513168184e-15 1.7130235054010e+01
+       10       2.43484420761470e-15 1.7130235054028e+01
+       11       2.41931653103735e-15 1.7130235054030e+01
+       12       2.40301963729793e-15 1.7130235054030e+01
+       13       2.38884320138935e-15 1.7130235054030e+01
+       14       2.38766272068013e-15 1.7130235054030e+01
+       15       2.34146740373684e-15 1.7130235054030e+01
+ Benchmark completed
+ VERIFICATION SUCCESSFUL
+ Zeta is     1.7130235054030e+01
+ Error is    5.2263371998924e-14
+
+
+ CG Benchmark Completed
+ class_npb       =                        A
+ Size            =                    14000
+ Total threads   =                        5
+ Iterations      =                       15
+ Time in seconds =                     2.79
+ Mop/s total     =                   535.81
+ Operation type  =           floating point
+ Verification    =               SUCCESSFUL
+ Version         =                      4.1
+ Compile date    =              16 Oct 2026
+ Compiler ver    =                   13.3.0
+ OpenMP version  =                   201511
+
+ Compile options:
+    CC           = g++ -std=c++14
+    CLINK        = $(CC)
+    C_LIB        = -lm
+    C_INC        = -I../common 
+    CFLAGS       = -O3 -fopenmp
+    CLINKFLAGS   = -O3 -fopenmp
+    RAND         = randdp
+
+
+----------------------------------------------------------------------
+    NPB-CPP is developed by: 
+        Dalvan Griebler
+        Gabriell Araujo (Sequential Porting)
+        Júnior Löff (Parallel Implementation)
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler; gabriell.araujo; junior.loff@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+real	0m3.809s
+user	0m10.220s
+sys	0m0.008s

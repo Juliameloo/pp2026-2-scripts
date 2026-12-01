@@ -1,0 +1,61 @@
+
+
+ NAS Parallel Benchmarks 4.1 Parallel Rust version with Rayon - CG Benchmark
+
+ Size:       14000
+ Iterations:    15
+ Initialization time =           1.421 seconds
+
+   iteration             ||r||                 zeta
+       1       2.57288047919263e-13   1.9999758127704e1
+       2       2.58455014708813e-15   1.7114049574551e1
+       3       2.52273646279923e-15   1.7129666894614e1
+       4       2.54101914037761e-15   1.7130211358119e1
+       5       2.52128796958177e-15   1.7130233885635e1
+       6       2.51571981231938e-15   1.7130234987948e1
+       7       2.50348900032561e-15   1.7130235049892e1
+       8       2.48920323365962e-15   1.7130235053751e1
+       9       2.46966730653701e-15   1.7130235054010e1
+      10       2.46482562072333e-15   1.7130235054028e1
+      11       2.46465502433440e-15   1.7130235054030e1
+      12       2.44394574339505e-15   1.7130235054030e1
+      13       2.41047688263311e-15   1.7130235054030e1
+      14       2.39837651658099e-15   1.7130235054030e1
+      15       2.38534404843180e-15   1.7130235054030e1
+ Benchmark completed
+ VERIFICATION SUCCESSFUL
+ Zeta is      +1.7130235054030e1
+ Error is   +5.2055977665595e-14
+
+
+ CG Benchmark Completed
+
+ Class           =    A
+ Size            =    14000
+ Total threads   =    5
+ Iterations      =    15
+ Time in seconds =    1.5648
+ Mop/s total     =    956.3535307769548
+ Operation type  =    Floating Point
+ Verification    =    SUCCESSFUL
+ Version         =    0.0.1
+ RAND            =    randdp
+
+
+
+----------------------------------------------------------------------
+    NPB-Rust is developed by: 
+        Eduardo Machado Martins
+        Leonardo Gibrowski Fae
+        Renato Barreto Hoffmann Filho
+        Lucas Sperhacke Bianchessi
+        Dalvan Griebler
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+real	0m2.992s
+user	0m9.086s
+sys	0m0.187s

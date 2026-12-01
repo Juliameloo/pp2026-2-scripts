@@ -1,0 +1,64 @@
+ Using compiled defaults
+
+
+ NAS Parallel Benchmarks 4.1 Serial Rust version - BT Benchmark
+
+ Size: 102 102 102
+ Iterations: 200    dt: 0.0003
+
+ Time step 1
+ Time step 20
+ Time step 40
+ Time step 60
+ Time step 80
+ Time step 100
+ Time step 120
+ Time step 140
+ Time step 160
+ Time step 180
+ Time step 200
+ Verification being performed for class_npb B
+ accuracy setting for epsilon =   1.0000000000000e-8
+ Comparison of RMS-norms of residual
+           1    1.4233597229287e3    1.4233597229287e3  7.3482401545462e-15
+           2    9.9330522590151e1    9.9330522590150e1  4.8642556962122e-15
+           3    3.5646025644535e2    3.5646025644535e2  3.0298608016653e-15
+           4    3.2485447959083e2    3.2485447959084e2  2.5547251692915e-14
+           5    3.2707541254660e3    3.2707541254659e3  7.6468922270923e-15
+ Comparison of RMS-norms of solution error
+           1    5.2969847140937e1    5.2969847140937e1  4.0242294858973e-16
+           2    4.4632896115671e0    4.4632896115671e0  1.9899636747710e-16
+           3    1.3122573342210e1    1.3122573342210e1  4.0609950344566e-16
+           4    1.2006925323559e1    1.2006925323559e1  2.9588871281057e-16
+           5    1.2459576151036e2    1.2459576151036e2  2.2811136659766e-16
+ Verification Successful
+
+
+ BT Benchmark Completed
+
+ Class           =    B
+ Size            =    102 x 102 x 102
+ Total threads   =    1
+ Iterations      =    200
+ Time in seconds =    451.1590
+ Mop/s total     =    1556.3909472948926
+ Operation type  =    Floating point
+ Verification    =    SUCCESSFUL
+ Version         =    0.0.1
+ RAND            =    randdp
+
+
+
+----------------------------------------------------------------------
+    NPB-Rust is developed by: 
+        Eduardo Machado Martins
+        Leonardo Gibrowski Fae
+        Renato Barreto Hoffmann Filho
+        Lucas Sperhacke Bianchessi
+        Dalvan Griebler
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler@edu.pucrs.br
+----------------------------------------------------------------------
+
+mem= 179784

@@ -1,0 +1,76 @@
+
+
+ NAS Parallel Benchmarks 4.1 Parallel C++ version with OpenMP - LU Benchmark
+
+ Size:  102x 102x 102
+ Iterations:  250
+
+ Time step    1
+ Time step   20
+ Time step   40
+ Time step   60
+ Time step   80
+ Time step  100
+ Time step  120
+ Time step  140
+ Time step  160
+ Time step  180
+ Time step  200
+ Time step  220
+ Time step  240
+ Time step  250
+
+ Verification being performed for class_npb B
+ Accuracy setting for epsilon =  1.0000000000000E-08
+ Comparison of RMS-norms of residual
+ FAILURE:  1                  -NAN 3.5532672969983E+03                 NAN
+ FAILURE:  2                  -NAN 2.6214750795311E+02                 NAN
+ FAILURE:  3                  -NAN 8.8333721850952E+02                 NAN
+ FAILURE:  4                  -NAN 7.7812774739425E+02                 NAN
+ FAILURE:  5                   NAN 7.3087969592545E+03                 NAN
+ Comparison of RMS-norms of solution error
+ FAILURE:  1                   NAN 1.1401176380213E+02                 NAN
+ FAILURE:  2                   NAN 8.1098963655422E+00                 NAN
+ FAILURE:  3                   NAN 2.8480597317698E+01                 NAN
+ FAILURE:  4                   NAN 2.5905394567833E+01                 NAN
+ FAILURE:  5                   NAN 2.6054907504857E+02                 NAN
+ Comparison of surface integral
+ FAILURE:                      NAN 4.7887162703308E+01                 NAN
+ Verification failed
+
+
+ LU Benchmark Completed
+ class_npb       =                        B
+ Size            =            102x 102x 102
+ Total threads   =                        6
+ Iterations      =                      250
+ Time in seconds =                   338.03
+ Mop/s total     =                  1475.68
+ Operation type  =           floating point
+ Verification    =             UNSUCCESSFUL
+ Version         =                      4.1
+ Compile date    =              21 Oct 2026
+ Compiler ver    =                   13.3.0
+ OpenMP version  =                   201511
+
+ Compile options:
+    CC           = g++ -std=c++14
+    CLINK        = $(CC)
+    C_LIB        = -lm
+    C_INC        = -I../common 
+    CFLAGS       = -O3 -fopenmp
+    CLINKFLAGS   = -O3 -fopenmp
+    RAND         = (none)
+
+
+----------------------------------------------------------------------
+    NPB-CPP is developed by: 
+        Dalvan Griebler
+        Gabriell Araujo (Sequential Porting)
+        Júnior Löff (Parallel Implementation)
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler; gabriell.araujo; junior.loff@edu.pucrs.br
+----------------------------------------------------------------------
+
+mem= 156848

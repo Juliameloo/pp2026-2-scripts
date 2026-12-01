@@ -1,0 +1,52 @@
+
+
+ NAS Parallel Benchmarks 4.1 Serial Rust version - EP Benchmark
+
+ Number of random numbers generated:           2147483648
+
+ EP Benchmark Results:
+
+ CPU Time =  165.7508
+ N = 2^   30
+ No. Gaussian Pairs =       843345606
+ Sums =       4.033815542441498e4      -2.660669192809231e4
+ Counts: 
+  0      393058470
+  1      375280898
+  2       70460742
+  3        4438852
+  4         105691
+  5            948
+  6              5
+  7              0
+  8              0
+
+
+ EP Benchmark Completed
+
+ Class           =    B
+ Size            =    2147483648
+ Total threads   =    1
+ Iterations      =    0
+ Time in seconds =    165.7508
+ Mop/s total     =    12.956101550630214
+ Operation type  =    Random numbers generated
+ Verification    =    SUCCESSFUL
+ Version         =    0.0.1
+ RAND            =    randdp
+
+
+
+----------------------------------------------------------------------
+    NPB-Rust is developed by: 
+        Eduardo Machado Martins
+        Leonardo Gibrowski Fae
+        Renato Barreto Hoffmann Filho
+        Lucas Sperhacke Bianchessi
+        Dalvan Griebler
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler@edu.pucrs.br
+----------------------------------------------------------------------
+
+mem= 2816

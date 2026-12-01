@@ -1,0 +1,61 @@
+
+
+ NAS Parallel Benchmarks 4.1 Parallel Rust version with Rayon - CG Benchmark
+
+ Size:       14000
+ Iterations:    15
+ Initialization time =           1.417 seconds
+
+   iteration             ||r||                 zeta
+       1       2.57180929060271e-13   1.9999758127704e1
+       2       2.57492733221627e-15   1.7114049574551e1
+       3       2.54176642311658e-15   1.7129666894614e1
+       4       2.54277365512268e-15   1.7130211358119e1
+       5       2.50728893309933e-15   1.7130233885635e1
+       6       2.51172474812809e-15   1.7130234987948e1
+       7       2.52266338814206e-15   1.7130235049892e1
+       8       2.49483591235250e-15   1.7130235053751e1
+       9       2.47885922103915e-15   1.7130235054010e1
+      10       2.45531524716984e-15   1.7130235054028e1
+      11       2.45388700075706e-15   1.7130235054030e1
+      12       2.45264372471561e-15   1.7130235054030e1
+      13       2.40853332307233e-15   1.7130235054030e1
+      14       2.42016023495463e-15   1.7130235054030e1
+      15       2.38389137587431e-15   1.7130235054030e1
+ Benchmark completed
+ VERIFICATION SUCCESSFUL
+ Zeta is      +1.7130235054030e1
+ Error is   +5.2055977665595e-14
+
+
+ CG Benchmark Completed
+
+ Class           =    A
+ Size            =    14000
+ Total threads   =    6
+ Iterations      =    15
+ Time in seconds =    1.5667
+ Mop/s total     =    955.185085282573
+ Operation type  =    Floating Point
+ Verification    =    SUCCESSFUL
+ Version         =    0.0.1
+ RAND            =    randdp
+
+
+
+----------------------------------------------------------------------
+    NPB-Rust is developed by: 
+        Eduardo Machado Martins
+        Leonardo Gibrowski Fae
+        Renato Barreto Hoffmann Filho
+        Lucas Sperhacke Bianchessi
+        Dalvan Griebler
+
+    In case of questions or problems, please send an e-mail to us:
+        dalvan.griebler@edu.pucrs.br
+----------------------------------------------------------------------
+
+
+real	0m2.989s
+user	0m10.416s
+sys	0m0.315s
